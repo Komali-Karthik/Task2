@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intermediate Web Dev Project</title>
+  <link rel="stylesheet" href="contact_form.css">
+</head>
+<body>
+  <nav>
+    <a href="#form">Contact Form</a>
+    <a href="#layout">Responsive Layout</a>
+    <a href="#todo">To-Do List</a>
+  </nav>
+
+  <section id="form" class="card">
+    <h2>📩 Contact Form</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Enter your name" required>
+      <input type="email" id="email" placeholder="Enter your email" required>
+      <textarea id="message" placeholder="Your message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <section id="layout" class="card">
+    <h2>📱 Responsive Layout</h2>
+    <div class="container">
+      <div class="box">Main Content Area</div>
+      <div class="box">Sidebar Content</div>
+    </div>
+  </section>
+
+  <section id="todo" class="card">
+    <h2>✅ To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <footer>
+    <p>© 2025 My Web Project | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="contact_form.js"></script>
+</body>
+</html>
